@@ -1,4 +1,4 @@
-# Restauratorska radiona Davor Štampalija
+# Restauratorska radiona
 
 Aplikacija za restauraciju klasičnih automobila (npr. VW Buba): podaci vozila, fotografije interijera i eksterijera, procjena stanja po zonama i troška restauracije, popis dijelova s poveznicama na EU trgovine (eBay.de, Google Shopping, Kiesow, Paruzzi, CSP, BBT). Motor i mehanika nisu dio procjene.
 
